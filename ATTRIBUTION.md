@@ -22,10 +22,3 @@ ACLED asks users to cite the data source, state the access date, identify the da
 - **Coverage in supplied data:** January 2003–July 2026.
 
 The source CSV is not included in this repository. Check the license displayed on the specific HDX resource you downloaded and retain any required attribution/license notice if you later redistribute it.
-
-## Before publishing
-
-- [ ] Replace the ACLED access-date placeholder with the actual date.
-- [ ] Check that every ACLED-derived figure includes an ACLED source note.
-- [ ] Do not add `acled_sudan.csv`, `wfp_food_prices_sdn_ACTUAL.csv`, or `panel_admin1_monthly.csv` unless the relevant rights clearly permit redistribution.
-- [ ] Keep the source/provider terms linked in the README.
