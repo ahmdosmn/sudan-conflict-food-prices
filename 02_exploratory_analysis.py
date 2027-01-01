@@ -16,8 +16,7 @@ sns.set_theme(style="whitegrid")
 plt.rcParams['figure.figsize'] = (10, 6)
 
 # Replace the placeholder with the actual ACLED data access date before public release.
-ACLED_ACCESS_DATE = '[ADD ACLED ACCESS DATE]'
-ACLED_SOURCE = f'Source: ACLED, Sudan monthly Admin2 aggregates (accessed {ACLED_ACCESS_DATE}).'
+ACLED_ACCESS_DATE = 'August 25, 2026'
 WFP_SOURCE = 'Source: World Food Programme (WFP), Food Prices for Sudan via HDX.'
 
 
