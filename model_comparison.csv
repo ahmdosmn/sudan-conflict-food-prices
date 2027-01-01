@@ -1,0 +1,4 @@
+model,r_squared,observations
+Events only,0.00521017708080862,3031
+Fatalities only,0.012983703802251001,3031
+Events + Fatalities,0.013566629873041691,3031
