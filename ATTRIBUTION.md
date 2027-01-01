@@ -4,7 +4,7 @@
 
 - **Source:** ACLED (Armed Conflict & Event Data), Sudan monthly Admin2-level aggregate file.
 - **Source site:** https://acleddata.com/
-- **Access date:** **March 25, 2026**. This date is not recorded in the supplied project files.
+- **Access date:** **Augest 25, 2026**. This date is not recorded in the supplied project files.
 - **Coverage in the supplied file:** 1997–July 2026.
 - **Variables used:** Admin1, Admin2, Admin2 P-code, Month, Year, Events, Fatalities.
 - **Processing:** retained rows with a non-missing Admin2 P-code; excluded the legacy Bahr el Ghazal and Equatoria groupings without P-codes; excluded Abyei from the modern Sudan panel; standardized Admin1 names; summed monthly event and fatality counts from Admin2 to Admin1; created a complete 18-state monthly panel and filled no-event months with zero.
